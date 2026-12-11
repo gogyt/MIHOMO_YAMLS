@@ -8,7 +8,7 @@
 
 | 特性 | `GeoLitePro.yaml` | `GeoLite.yaml` | `RulePro.yaml` | `RuleLitePro.yaml` | `Rule.yaml` | `RuleLite.yaml` | `GeoPro.yaml` | `Geo.yaml` | `RuleBeta.yaml` | `GeoBeta.yaml` |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **大小** | 39.4 KB | 35.0 KB | 61.1 KB | 43.0 KB | 48.2 KB | 38.5 KB | 53.6 KB | 42.1 KB | 70.3 KB | 59.4 KB |
+| **大小** | 39.4 KB | 34.9 KB | 61.1 KB | 43.0 KB | 48.2 KB | 38.5 KB | 53.6 KB | 42.1 KB | 70.3 KB | 59.4 KB |
 | **混合端口** | 7893 | 7893 | 7893 | 7893 | 7893 | 7893 | 7893 | 7893 | 7893 | 7893 |
 | **面板地址** | 0.0.0.0:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 |
 | **运行模式** | rule | rule | rule | rule | rule | rule | rule | rule | rule | rule |
@@ -50,7 +50,7 @@
 </details>
 
 #### 📝 GeoLite.yaml
-- **路径**: `GeoLite.yaml` | **大小**: 35.0 KB | [查看源码](https://github.com/gogyt/MIHOMO_YAMLS/blob/main/THEYAMLS/General_Config/gogyt/GeoLite.yaml)
+- **路径**: `GeoLite.yaml` | **大小**: 34.9 KB | [查看源码](https://github.com/gogyt/MIHOMO_YAMLS/blob/main/THEYAMLS/General_Config/gogyt/GeoLite.yaml)
 - **模式**: rule | **TUN**: ✅ | **IPv6**: ✅
 <details>
 <summary>🔍 策略组 (48个)</summary>
