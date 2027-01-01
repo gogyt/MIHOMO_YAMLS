@@ -6,15 +6,15 @@
 
 ## ⚔️ 配置横向对比
 
-| 特性 | `clash-lite.yaml` | `Clash-Fallback.yaml` | `clash-standard-noicon.yaml` | `clash-advanced.yaml` |
+| 特性 | `clash-lite.yaml` | `clash-standard-noicon.yaml` | `clash-advanced.yaml` | `Clash-Fallback.yaml` |
 | :--- | :--- | :--- | :--- | :--- |
-| **大小** | 16.7 KB | 23.2 KB | 13.4 KB | 37.3 KB |
-| **混合端口** | 7893 | 7893 | 7893 | 7890 |
-| **面板地址** | 0.0.0.0:9090 | 0.0.0.0:9090 | 127.0.0.1:9090 | 0.0.0.0:9090 |
+| **大小** | 16.7 KB | 13.4 KB | 37.3 KB | 23.2 KB |
+| **混合端口** | 7893 | 7893 | 7890 | 7893 |
+| **面板地址** | 0.0.0.0:9090 | 127.0.0.1:9090 | 0.0.0.0:9090 | 0.0.0.0:9090 |
 | **运行模式** | rule | rule | rule | rule |
 | **TUN** | ✅ | ✅ | ✅ | ✅ |
-| **策略组** | **33** | **49** | **36** | **65** |
-| **规则数** | **55** | **46** | **43** | **98** |
+| **策略组** | **33** | **36** | **65** | **49** |
+| **规则数** | **55** | **43** | **98** | **46** |
 
 ## 📄 配置详情
 
@@ -47,37 +47,6 @@
 | 👆 国内媒体 | `select` |
 | 👆 微软硬盘 | `select` |
 | ... | 还有 13 个 |
-</details>
-
-#### 📝 Clash-Fallback.yaml
-- **路径**: `Clash-Fallback.yaml` | **大小**: 23.2 KB | [查看源码](https://github.com/gogyt/MIHOMO_YAMLS/blob/main/THEYAMLS/General_Config/sev7enshare/Clash-Fallback.yaml)
-- **模式**: rule | **TUN**: ✅ | **IPv6**: ✅
-<details>
-<summary>🔍 策略组 (49个)</summary>
-
-| 名称 | 类型 |
-| :--- | :--- |
-| 👆 所有-手动 | `select` |
-| ♻️ 所有-自动 | `url-test` |
-| 👆 ChatGPT | `select` |
-| 👆 GitHub | `select` |
-| 👆 Telegram | `select` |
-| 👆 Twitter(X) | `select` |
-| 👆 WhatsApp | `select` |
-| 👆 Facebook | `select` |
-| 👆 YouTube | `select` |
-| 👆 TikTok | `select` |
-| 👆 Disney | `select` |
-| 👆 Netflix | `select` |
-| 👆 HBO | `select` |
-| 👆 Spotify | `select` |
-| 👆 Crypto | `select` |
-| 👆 Amazon | `select` |
-| 👆 Apple | `select` |
-| 👆 Microsoft | `select` |
-| 👆 Google | `select` |
-| 👆 Check | `select` |
-| ... | 还有 29 个 |
 </details>
 
 #### 📝 clash-standard-noicon.yaml
@@ -140,4 +109,35 @@
 | 👆 TikTok | `select` |
 | 👆 NETFLIX | `select` |
 | ... | 还有 45 个 |
+</details>
+
+#### 📝 Clash-Fallback.yaml
+- **路径**: `Clash-Fallback.yaml` | **大小**: 23.2 KB | [查看源码](https://github.com/gogyt/MIHOMO_YAMLS/blob/main/THEYAMLS/General_Config/sev7enshare/Clash-Fallback.yaml)
+- **模式**: rule | **TUN**: ✅ | **IPv6**: ✅
+<details>
+<summary>🔍 策略组 (49个)</summary>
+
+| 名称 | 类型 |
+| :--- | :--- |
+| 👆 所有-手动 | `select` |
+| ♻️ 所有-自动 | `url-test` |
+| 👆 ChatGPT | `select` |
+| 👆 GitHub | `select` |
+| 👆 Telegram | `select` |
+| 👆 Twitter(X) | `select` |
+| 👆 WhatsApp | `select` |
+| 👆 Facebook | `select` |
+| 👆 YouTube | `select` |
+| 👆 TikTok | `select` |
+| 👆 Disney | `select` |
+| 👆 Netflix | `select` |
+| 👆 HBO | `select` |
+| 👆 Spotify | `select` |
+| 👆 Crypto | `select` |
+| 👆 Amazon | `select` |
+| 👆 Apple | `select` |
+| 👆 Microsoft | `select` |
+| 👆 Google | `select` |
+| 👆 Check | `select` |
+| ... | 还有 29 个 |
 </details>
